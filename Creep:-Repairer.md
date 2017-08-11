@@ -1,5 +1,5 @@
 ## Summary
-Repairs structures at less than full health. Does not repair walls or ramparts (there are dedicated wall repairers and rampart repairers).
+Repairs structures at less than full health. Does not repair walls or ramparts (there are dedicated wall repairers and rampart repairers). Fallback to upgrader role.
 
 ## RCL 2
 Spawn one. Collect energy from a random container. Collect from an energy source if there are no containers.

@@ -10,7 +10,7 @@ Prioritize harvesters, miners, couriers, and transporters.
 - Third priority is spawning healers.
 - Fifty-percent chance courier and harvesters transfer energy to a tower, if tower needs it.
 
-## Invasion
+## Invade
 - Continue to prioritize harvesters, miners, couriers, and transporters.
 - Second priority is invaders.
 - Third priority is healers.

@@ -1,5 +1,5 @@
 ## Summary
-Collects energy and builds structures. Fallback to repairer role. Spawn only if there are construction sites.
+Collects energy and builds structures. Fallback to upgrader role. Spawn only if there are construction sites.
 
 ## RCL 2
 Spawn two. Prefer to collect energy from containers, but collect from energy source if no containers are available. Construct the oldest construction site.

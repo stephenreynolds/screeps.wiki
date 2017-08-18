@@ -1,2 +1,0 @@
-## Summary
-Invades a given room, attacking the spawn, creeps, and structures, in that order. Balance one ATTACK, one MOVE, and two TOUGH parts. Maximum cost of [energyCapacityAvailable / 5], up to a maximum of 750. Spawns when Game.rooms[ROOM_NAME].memory.invadeRoom is defined.

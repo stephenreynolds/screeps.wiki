@@ -1,2 +1,0 @@
-## Summary
-Reserves a given room. Two CLAIM and two MOVE parts. Spawn at RCL 5 or higher when Game.rooms[ROOM_NAME].memory.reserveRoom is defined. Also sign the reserved room if Game.rooms[ROOM_NAME].memory.reserveMessage is defined.
